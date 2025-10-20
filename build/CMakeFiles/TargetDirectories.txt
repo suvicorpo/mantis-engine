@@ -1,0 +1,3 @@
+C:/Users/hnorthend/OneDrive - Brisbane Catholic Education/Documents/mantis-engine/build/CMakeFiles/mantis.dir
+C:/Users/hnorthend/OneDrive - Brisbane Catholic Education/Documents/mantis-engine/build/CMakeFiles/edit_cache.dir
+C:/Users/hnorthend/OneDrive - Brisbane Catholic Education/Documents/mantis-engine/build/CMakeFiles/rebuild_cache.dir

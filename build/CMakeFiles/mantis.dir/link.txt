@@ -1,0 +1,3 @@
+C:\CMake\cmake-4.1.0-windows-x86_64\bin\cmake.exe -E rm -f CMakeFiles\mantis.dir/objects.a
+C:\mingw64\bin\ar.exe qc CMakeFiles\mantis.dir/objects.a @CMakeFiles\mantis.dir\objects1.rsp
+C:\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\mantis.dir/objects.a -Wl,--no-whole-archive -o mantis.exe -Wl,--out-implib,libmantis.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\mantis.dir\linkLibs.rsp

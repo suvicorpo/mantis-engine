@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/hnorthend/OneDrive - Brisbane Catholic Education/Documents/mantis-engine/build",
+  "command": "C:\\mingw64\\bin\\g++.exe  @CMakeFiles/mantis.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\mantis.dir\\src\\main.cpp.obj -c \"C:\\Users\\hnorthend\\OneDrive - Brisbane Catholic Education\\Documents\\mantis-engine\\src\\main.cpp\"",
+  "file": "C:/Users/hnorthend/OneDrive - Brisbane Catholic Education/Documents/mantis-engine/src/main.cpp",
+  "output": "CMakeFiles/mantis.dir/src/main.cpp.obj"
+}
+]

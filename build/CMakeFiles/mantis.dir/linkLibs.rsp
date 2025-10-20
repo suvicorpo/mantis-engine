@@ -1,0 +1,1 @@
+  -LC:/Users/HNORTH~1/ONEDRI~1/DOCUME~1/MANTIS~1/LIBRAR~1/SDL2/lib  -LC:/Users/HNORTH~1/ONEDRI~1/DOCUME~1/MANTIS~1/LIBRAR~1/SDL2_I~1/lib  -LC:/Users/HNORTH~1/ONEDRI~1/DOCUME~1/MANTIS~1/LIBRAR~1/SDL2_ttf/lib  -lSDL2main -lSDL2 -lSDL2_ttf -lSDL2_image -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32 
